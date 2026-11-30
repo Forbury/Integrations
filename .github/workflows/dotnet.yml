@@ -37,3 +37,7 @@ jobs:
     - name: Test (.NET Framework 4.8)
       if: runner.os == 'Windows'
       run: dotnet test --no-build --verbosity normal --framework net48
+    # Installs the built nupkg into a consumer app: fails on vulnerable dependencies or a broken auth/API call.
+    - name: Package smoke test
+      shell: pwsh
+      run: ./test/PackageSmoke/run.ps1
