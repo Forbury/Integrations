@@ -46,6 +46,8 @@
     <PackageReference Include="Microsoft.AspNetCore.Http.Extensions" Version="2.3.14" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Abstractions" Version="2.3.14" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.14" />
+    <!-- Mvc.Core 2.3.14 resolves WebUtilities 2.3.12 via Http 2.3.13 (CVE-2026-118750); 2.3.14 is the patched one. -->
+    <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.14" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="8.0.2" />
     <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.1" />
     <PackageReference Include="System.Net.Http" Version="4.3.4" />
