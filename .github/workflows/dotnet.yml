@@ -41,3 +41,11 @@ jobs:
     - name: Package smoke test
       shell: pwsh
       run: ./test/PackageSmoke/run.ps1
+    # Runs only after every check above passed, so the artifact is a package that was tested.
+    - name: Upload NuGet package
+      if: runner.os == 'Windows'
+      uses: actions/upload-artifact@v4
+      with:
+        name: nupkg
+        path: src/Forbury.Integrations/bin/Release/*.nupkg
+        if-no-files-found: error
