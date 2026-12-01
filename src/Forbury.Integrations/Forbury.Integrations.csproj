@@ -9,6 +9,7 @@
     <PackageIcon>logo_128x128.png</PackageIcon>
     <PackageTags>dotnet;fintech;finance;integrations</PackageTags>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <PackageReleaseNotes>https://github.com/Forbury/Integrations/blob/master/CHANGELOG.md</PackageReleaseNotes>
   </PropertyGroup>
 
   <PropertyGroup>
