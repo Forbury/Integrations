@@ -8,7 +8,7 @@ listed on [GitHub Releases](https://github.com/Forbury/Integrations/releases).
 Add an entry under the version in the csproj with each PR. On release, replace
 `Unreleased` with the date and copy the section into the GitHub Release.
 
-## [1.10.0] - Unreleased
+## [1.10.0] - 2026-12-01
 
 The public API is unchanged.
 
