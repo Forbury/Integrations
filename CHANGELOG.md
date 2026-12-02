@@ -8,6 +8,24 @@ listed on [GitHub Releases](https://github.com/Forbury/Integrations/releases).
 Add an entry under the version in the csproj with each PR. On release, replace
 `Unreleased` with the date and copy the section into the GitHub Release.
 
+## [2.0.0] - Unreleased
+
+This is a breaking change for anyone not on .NET 10. The public API is unchanged.
+
+### Changed
+
+- The package now targets `net10.0` only, replacing `netstandard2.0` and `net8.0`.
+  .NET Framework, .NET Core 3.1 to 7, .NET 8 and .NET 9 apps can no longer install it
+  and should stay on 1.10.0.
+
+### Removed
+
+- The `netstandard2.0` build and its package dependencies: the ASP.NET Core 2.3.14
+  packages, Microsoft.Extensions.Configuration.Binder, Microsoft.Extensions.Http,
+  System.Net.Http and System.ComponentModel.Annotations. ASP.NET Core and
+  Microsoft.Extensions come from the shared framework, so the only package dependency
+  is Newtonsoft.Json.
+
 ## [1.10.0] - 2026-12-01
 
 The public API is unchanged.
@@ -39,4 +57,5 @@ The public API is unchanged.
   versions carry CVE-2026-118750
   ([GHSA-6527-9fp8-r4x6](https://github.com/advisories/GHSA-6527-9fp8-r4x6)).
 
+[2.0.0]: https://github.com/Forbury/Integrations/compare/1.10.0...2.0.0
 [1.10.0]: https://github.com/Forbury/Integrations/compare/1.9.3...1.10.0

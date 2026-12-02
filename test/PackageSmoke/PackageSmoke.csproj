@@ -2,8 +2,7 @@
   <!-- Installs the built nupkg the way a customer does. Not in the solution: run.ps1 builds the package first. -->
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
-    <TargetFrameworks Condition="'$(OS)' == 'Windows_NT'">net48;$(TargetFrameworks)</TargetFrameworks>
+    <TargetFramework>net10.0</TargetFramework>
     <LangVersion>latest</LangVersion>
     <IsPackable>false</IsPackable>
     <NuGetAudit>true</NuGetAudit>
@@ -15,10 +14,5 @@
   <ItemGroup>
     <!-- Mapped to the local feed only, so this is always the package just built. -->
     <PackageReference Include="Forbury.Integrations" Version="*-*" />
-  </ItemGroup>
-  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
-    <PackageReference Include="Microsoft.Extensions.Configuration" Version="8.0.0" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
-    <Reference Include="System.Net.Http" />
   </ItemGroup>
 </Project>
