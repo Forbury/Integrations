@@ -8,7 +8,7 @@ listed on [GitHub Releases](https://github.com/Forbury/Integrations/releases).
 Add an entry under the version in the csproj with each PR. On release, replace
 `Unreleased` with the date and copy the section into the GitHub Release.
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-02
 
 This is a breaking change for anyone not on .NET 10. The public API is unchanged.
 
